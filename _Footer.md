@@ -1,2 +1,1 @@
 <img src="https://github.com/Circular-TwAIn/.github/blob/main/profile/image/Circular%20Twain%20Logo-black.png" height="60" alt="Circular TwAIn">
-<img src="https://github.com/Circular-TwAIn/.github/blob/main/profile/image/Picture1.png" height="30" align="right"  alt="Co-funded by the European Union">
