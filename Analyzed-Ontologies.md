@@ -14,7 +14,7 @@ Here you can find a list of the ontologies that are being considered for the Cir
 - [Ontology of units of Measure (OM)](https://github.com/HajoRijgersberg/OM)
 - [Semantic Sensor Network (SSN)/Sensor-Observation-Sampling-Actuator Ontology (SOSA)](https://www.w3.org/TR/vocab-ssn/)
 
-## 2.3.3	Domain specific ontologies
+## Domain specific ontologies
 
 - [Elementary Multiperspective Material Ontology (EMMO)](https://emmo-repo.github.io/)
 - [Battery INterFace Ontology (BattINFO)](https://github.com/BIG-MAP/BattINFO)
