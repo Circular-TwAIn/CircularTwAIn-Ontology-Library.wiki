@@ -22,4 +22,4 @@ Here you can find a list of the ontologies that were added into the CircularTwaI
 - [Person Ontology](http://ontology.eil.utoronto.ca/icity/Person/1.2/) - 1.2
 - [Data Catalog Vocabulary (DCAT)](https://www.w3.org/TR/vocab-dcat-3/) - 3
 - [The International Data Spaces (IDS) Information Model](https://github.com/International-Data-Spaces-Association/InformationModel) - 4.2.0
-- [Battery Pass Information Model] (https://github.com/batterypass/BatteryPassDataModel) - 1.0.0
+- [Battery Pass Information Model](https://github.com/batterypass/BatteryPassDataModel) - 1.0.0
